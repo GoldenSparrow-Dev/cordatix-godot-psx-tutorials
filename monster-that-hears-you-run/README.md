@@ -27,6 +27,6 @@ In Godot 4.3 and 4.7.2, with Papered of the free sampler standing with its back 
 
 ## The devlog and the pack
 
-The step-by-step walkthrough comes as a devlog on itch.io on 20 November 2026; this README is the tutorial until then. It is written for [Cordatix PSX Horror Monsters](https://cordatix.itch.io/haunted-psx-monsters), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
+The step-by-step walkthrough is the devlog [How to Make a Monster That Hears You Run in Godot 4 (Cordatix PSX Horror Monsters)](https://cordatix.itch.io/haunted-psx-monsters/devlog/1793387/how-to-make-a-monster-that-hears-you-run-in-godot-4) on itch.io, written for [Cordatix PSX Horror Monsters](https://cordatix.itch.io/haunted-psx-monsters), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
 
 The code is MIT licensed ([LICENSE](../LICENSE)). The pictures show Cordatix asset packs and are not covered by the MIT license.

@@ -28,6 +28,6 @@ In Godot 4.3 and 4.7.2 on a stand-in body in a straight corridor: a collider on 
 
 ## The devlog and the pack
 
-The step-by-step walkthrough comes as a devlog on itch.io on 7 December 2026; this README is the tutorial until then. It is written for [Liminal PSX Entities](https://cordatix.itch.io/liminal-psx-entities), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
+The step-by-step walkthrough is the devlog [How to Make a Monster That Waits at the End of the Corridor in Godot 4 (Liminal PSX Entities 1.0)](https://cordatix.itch.io/liminal-psx-entities/devlog/1787436/how-to-make-a-monster-that-waits-at-the-end-of-the-corridor-in-godot-4-liminal-psx-entities) on itch.io, written for [Liminal PSX Entities](https://cordatix.itch.io/liminal-psx-entities), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
 
 The code is MIT licensed ([LICENSE](../LICENSE)). The pictures show Cordatix asset packs and are not covered by the MIT license.

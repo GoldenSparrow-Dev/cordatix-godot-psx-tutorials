@@ -27,6 +27,6 @@ In Godot 4.3 and 4.7.2, with a stand-in bell in any project: ring(3) strikes thr
 
 ## The devlog and the pack
 
-The step-by-step walkthrough comes as a devlog on itch.io on 23 November 2026; this README is the tutorial until then. It is written for [Cordatix PSX Horror Village](https://cordatix.itch.io/cordatix-psx-horror-village), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
+The step-by-step walkthrough is the devlog [How to Ring a Bell That Swings in Its Turret in Godot 4 (Cordatix PSX Horror Village 2.0)](https://cordatix.itch.io/cordatix-psx-horror-village/devlog/1800739/how-to-ring-a-bell-that-swings-in-its-turret-in-godot-4-cordatix-psx-horror-village) on itch.io, written for [Cordatix PSX Horror Village](https://cordatix.itch.io/cordatix-psx-horror-village), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
 
 The code is MIT licensed ([LICENSE](../LICENSE)). The pictures show Cordatix asset packs and are not covered by the MIT license.

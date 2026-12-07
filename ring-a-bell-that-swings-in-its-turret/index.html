@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../site.css">
 <link rel="icon" href="../favicon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "author": {"@type": "Organization", "name": "Cordatix", "sameAs": ["https://cordatix.itch.io", "https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials"], "url": "https://cordatix.itch.io"}, "description": "A bell that swings in steps on its headstock, the clapper striking at the top of every swing, your own sound on each stroke, then down to rest", "headline": "How to Ring a Bell That Swings in Its Turret in Godot 4", "image": "https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/ring-a-bell-that-swings-in-its-turret/thumb.png", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://opensource.org/licenses/MIT", "mainEntityOfPage": "https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/ring-a-bell-that-swings-in-its-turret/", "programmingLanguage": "GDScript", "publisher": {"@type": "Organization", "name": "Cordatix", "sameAs": ["https://cordatix.itch.io", "https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials"], "url": "https://cordatix.itch.io"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "author": {"@type": "Organization", "name": "Cordatix", "sameAs": ["https://cordatix.itch.io", "https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials"], "url": "https://cordatix.itch.io"}, "description": "A bell that swings in steps on its headstock, the clapper striking at the top of every swing, your own sound on each stroke, then down to rest", "headline": "How to Ring a Bell That Swings in Its Turret in Godot 4", "image": "https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/ring-a-bell-that-swings-in-its-turret/thumb.png", "inLanguage": "en", "isAccessibleForFree": true, "isBasedOn": "https://cordatix.itch.io/cordatix-psx-horror-village/devlog/1800739/how-to-ring-a-bell-that-swings-in-its-turret-in-godot-4-cordatix-psx-horror-village", "license": "https://opensource.org/licenses/MIT", "mainEntityOfPage": "https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/ring-a-bell-that-swings-in-its-turret/", "programmingLanguage": "GDScript", "publisher": {"@type": "Organization", "name": "Cordatix", "sameAs": ["https://cordatix.itch.io", "https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials"], "url": "https://cordatix.itch.io"}}</script>
 </head>
 <body>
 <header class="top"><a class="brand" href="../">CORDATIX</a><nav><a href="../">Tutorials</a> <a href="../samplers.html">Free samplers</a> <a href="../packs.html">Packs</a> <a href="https://cordatix.itch.io">Store on itch.io</a></nav></header>
@@ -45,7 +45,7 @@
 <pre><code>extends Node3D
 ## How to Ring a Bell That Swings in Its Turret in Godot 4
 ## Cordatix Godot 4 PSX tutorials, MIT licensed: https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials
-## Written for: https://cordatix.itch.io/cordatix-psx-horror-village
+## The devlog: https://cordatix.itch.io/cordatix-psx-horror-village/devlog/1800739/how-to-ring-a-bell-that-swings-in-its-turret-in-godot-4-cordatix-psx-horror-village
 ## Rings a bell that swings in its turret, the way the PS1 moved things: in steps. Put it on any Node3D whose child
 ## (pivot) turns about its X axis: the bell hangs under that axis. ring() swings it, the swing growing to its full
 ## height, and every time it reaches the top of a swing the clapper strikes: `struck` fires and, if you gave it one, a
@@ -130,7 +130,7 @@ func _process(delta: float) -&gt; void:
 	pivot.rotation.x = sin(phase) * _amp
 </code></pre>
 <h2>The devlog and the pack</h2>
-<p>The step-by-step walkthrough comes as a devlog on itch.io on 23 November 2026; this page is the tutorial until then. It is written for <a href="https://cordatix.itch.io/cordatix-psx-horror-village">Cordatix PSX Horror Village</a>, a PS1-style asset pack by <a href="https://cordatix.itch.io">Cordatix</a> for Godot 4, Unity, Unreal and Blender.</p>
+<p>The step-by-step walkthrough is the devlog <a href="https://cordatix.itch.io/cordatix-psx-horror-village/devlog/1800739/how-to-ring-a-bell-that-swings-in-its-turret-in-godot-4-cordatix-psx-horror-village">How to Ring a Bell That Swings in Its Turret in Godot 4 (Cordatix PSX Horror Village 2.0)</a> on itch.io, written for <a href="https://cordatix.itch.io/cordatix-psx-horror-village">Cordatix PSX Horror Village</a>, a PS1-style asset pack by <a href="https://cordatix.itch.io">Cordatix</a> for Godot 4, Unity, Unreal and Blender.</p>
 </main>
 <footer><p>Cordatix: PS1-style asset packs for Godot 4, Unity, Unreal and Blender, on <a href="https://cordatix.itch.io">itch.io</a>. The tutorials' code on <a href="https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials">GitHub</a>, MIT licensed; the pictures show Cordatix asset packs and are not covered by the MIT license.</p></footer>
 </body>

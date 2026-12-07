@@ -2,7 +2,7 @@ class_name CorridorWatcher
 extends CharacterBody3D
 ## How to Make a Monster That Waits at the End of the Corridor in Godot 4
 ## Cordatix Godot 4 PSX tutorials, MIT licensed: https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials
-## Written for: https://cordatix.itch.io/liminal-psx-entities
+## The devlog: https://cordatix.itch.io/liminal-psx-entities/devlog/1787436/how-to-make-a-monster-that-waits-at-the-end-of-the-corridor-in-godot-4-liminal-psx-entities
 ## A monster that waits at the end of the corridor, in Godot 4.3+. While you can see it and come closer than `near`,
 ## it backs away, still facing you; while your back is turned it follows, up to `near`; farther than `far` it follows
 ## whether you look or not. It never comes closer while you watch it.

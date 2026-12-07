@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../site.css">
 <link rel="icon" href="../favicon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "author": {"@type": "Organization", "name": "Cordatix", "sameAs": ["https://cordatix.itch.io", "https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials"], "url": "https://cordatix.itch.io"}, "description": "A monster that backs away as you walk at it, still facing you, and follows when your back is turned, always at the same distance", "headline": "How to Make a Monster That Waits at the End of the Corridor in Godot 4", "image": "https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/monster-that-waits-at-the-end-of-the-corridor/thumb.png", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://opensource.org/licenses/MIT", "mainEntityOfPage": "https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/monster-that-waits-at-the-end-of-the-corridor/", "programmingLanguage": "GDScript", "publisher": {"@type": "Organization", "name": "Cordatix", "sameAs": ["https://cordatix.itch.io", "https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials"], "url": "https://cordatix.itch.io"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "author": {"@type": "Organization", "name": "Cordatix", "sameAs": ["https://cordatix.itch.io", "https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials"], "url": "https://cordatix.itch.io"}, "description": "A monster that backs away as you walk at it, still facing you, and follows when your back is turned, always at the same distance", "headline": "How to Make a Monster That Waits at the End of the Corridor in Godot 4", "image": "https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/monster-that-waits-at-the-end-of-the-corridor/thumb.png", "inLanguage": "en", "isAccessibleForFree": true, "isBasedOn": "https://cordatix.itch.io/liminal-psx-entities/devlog/1787436/how-to-make-a-monster-that-waits-at-the-end-of-the-corridor-in-godot-4-liminal-psx-entities", "license": "https://opensource.org/licenses/MIT", "mainEntityOfPage": "https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/monster-that-waits-at-the-end-of-the-corridor/", "programmingLanguage": "GDScript", "publisher": {"@type": "Organization", "name": "Cordatix", "sameAs": ["https://cordatix.itch.io", "https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials"], "url": "https://cordatix.itch.io"}}</script>
 </head>
 <body>
 <header class="top"><a class="brand" href="../">CORDATIX</a><nav><a href="../">Tutorials</a> <a href="../samplers.html">Free samplers</a> <a href="../packs.html">Packs</a> <a href="https://cordatix.itch.io">Store on itch.io</a></nav></header>
@@ -47,7 +47,7 @@
 extends CharacterBody3D
 ## How to Make a Monster That Waits at the End of the Corridor in Godot 4
 ## Cordatix Godot 4 PSX tutorials, MIT licensed: https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials
-## Written for: https://cordatix.itch.io/liminal-psx-entities
+## The devlog: https://cordatix.itch.io/liminal-psx-entities/devlog/1787436/how-to-make-a-monster-that-waits-at-the-end-of-the-corridor-in-godot-4-liminal-psx-entities
 ## A monster that waits at the end of the corridor, in Godot 4.3+. While you can see it and come closer than `near`,
 ## it backs away, still facing you; while your back is turned it follows, up to `near`; farther than `far` it follows
 ## whether you look or not. It never comes closer while you watch it.
@@ -130,7 +130,7 @@ func _play(clip: String) -&gt; void:
 		anim.play(clip, 0.2)
 </code></pre>
 <h2>The devlog and the pack</h2>
-<p>The step-by-step walkthrough comes as a devlog on itch.io on 7 December 2026; this page is the tutorial until then. It is written for <a href="https://cordatix.itch.io/liminal-psx-entities">Liminal PSX Entities</a>, a PS1-style asset pack by <a href="https://cordatix.itch.io">Cordatix</a> for Godot 4, Unity, Unreal and Blender.</p>
+<p>The step-by-step walkthrough is the devlog <a href="https://cordatix.itch.io/liminal-psx-entities/devlog/1787436/how-to-make-a-monster-that-waits-at-the-end-of-the-corridor-in-godot-4-liminal-psx-entities">How to Make a Monster That Waits at the End of the Corridor in Godot 4 (Liminal PSX Entities 1.0)</a> on itch.io, written for <a href="https://cordatix.itch.io/liminal-psx-entities">Liminal PSX Entities</a>, a PS1-style asset pack by <a href="https://cordatix.itch.io">Cordatix</a> for Godot 4, Unity, Unreal and Blender.</p>
 </main>
 <footer><p>Cordatix: PS1-style asset packs for Godot 4, Unity, Unreal and Blender, on <a href="https://cordatix.itch.io">itch.io</a>. The tutorials' code on <a href="https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials">GitHub</a>, MIT licensed; the pictures show Cordatix asset packs and are not covered by the MIT license.</p></footer>
 </body>

@@ -1,7 +1,7 @@
 extends Node3D
 ## How to Hang Charms from a Tree That Sway in the Wind in Godot 4
 ## Cordatix Godot 4 PSX tutorials, MIT licensed: https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials
-## Written for: https://cordatix.itch.io/cordatix-psx-horror-forest
+## The devlog: https://cordatix.itch.io/cordatix-psx-horror-forest/devlog/1809414/how-to-hang-charms-from-a-tree-that-sway-in-the-wind-in-godot-4-psx-horror-forest
 ## Hangs charms from a tree on cords and sways them in a PS1-style stepped wind (Godot 4.3+).
 ## Put Marker3D children named "Hang..." on the tree's limbs where a cord can be tied.
 

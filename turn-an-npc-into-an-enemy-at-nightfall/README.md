@@ -28,6 +28,6 @@ In Godot 4.3 and 4.7.2, with the ploughman of the Villagers bonus: by day the da
 
 ## The devlog and the pack
 
-The step-by-step walkthrough comes as a devlog on itch.io on 1 December 2026; this README is the tutorial until then. It is written for [PSX Bystanders NPC Pack](https://cordatix.itch.io/psx-bystanders-npc-pack), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
+The step-by-step walkthrough is the devlog [How to Turn an NPC into an Enemy at Nightfall in Godot 4 (PSX Bystanders NPC Pack)](https://cordatix.itch.io/psx-bystanders-npc-pack/devlog/1787619/how-to-turn-an-npc-into-an-enemy-at-nightfall-in-godot-4-psx-bystanders-npc-pack) on itch.io, written for [PSX Bystanders NPC Pack](https://cordatix.itch.io/psx-bystanders-npc-pack), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
 
 The code is MIT licensed ([LICENSE](../LICENSE)). The pictures show Cordatix asset packs and are not covered by the MIT license.

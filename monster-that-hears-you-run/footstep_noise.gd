@@ -1,7 +1,7 @@
 extends Node
 ## How to Make a Monster That Hears You Run in Godot 4
 ## Cordatix Godot 4 PSX tutorials, MIT licensed: https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials
-## Written for: https://cordatix.itch.io/haunted-psx-monsters
+## The devlog: https://cordatix.itch.io/haunted-psx-monsters/devlog/1793387/how-to-make-a-monster-that-hears-you-run-in-godot-4
 ## Footsteps a monster can hear. Put this under the player (a CharacterBody3D): every step makes a noise that
 ## carries further the faster the player moves, and every wall between the step and a monster muffles it.
 ## A monster hears it through its hear(position) method: the monsters of Cordatix PSX Horror Monsters have one.

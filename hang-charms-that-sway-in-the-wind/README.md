@@ -27,6 +27,6 @@ In Godot 4.3 and 4.7.2, with stand-in charms on four markers in any project: eve
 
 ## The devlog and the pack
 
-The step-by-step walkthrough comes as a devlog on itch.io on 26 November 2026; this README is the tutorial until then. It is written for [PSX Horror Forest](https://cordatix.itch.io/cordatix-psx-horror-forest), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
+The step-by-step walkthrough is the devlog [How to Hang Charms from a Tree That Sway in the Wind in Godot 4 (PSX Horror Forest 2.0)](https://cordatix.itch.io/cordatix-psx-horror-forest/devlog/1809414/how-to-hang-charms-from-a-tree-that-sway-in-the-wind-in-godot-4-psx-horror-forest) on itch.io, written for [PSX Horror Forest](https://cordatix.itch.io/cordatix-psx-horror-forest), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
 
 The code is MIT licensed ([LICENSE](../LICENSE)). The pictures show Cordatix asset packs and are not covered by the MIT license.

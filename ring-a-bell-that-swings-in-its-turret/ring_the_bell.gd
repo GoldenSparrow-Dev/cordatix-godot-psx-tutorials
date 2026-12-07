@@ -1,7 +1,7 @@
 extends Node3D
 ## How to Ring a Bell That Swings in Its Turret in Godot 4
 ## Cordatix Godot 4 PSX tutorials, MIT licensed: https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials
-## Written for: https://cordatix.itch.io/cordatix-psx-horror-village
+## The devlog: https://cordatix.itch.io/cordatix-psx-horror-village/devlog/1800739/how-to-ring-a-bell-that-swings-in-its-turret-in-godot-4-cordatix-psx-horror-village
 ## Rings a bell that swings in its turret, the way the PS1 moved things: in steps. Put it on any Node3D whose child
 ## (pivot) turns about its X axis: the bell hangs under that axis. ring() swings it, the swing growing to its full
 ## height, and every time it reaches the top of a swing the clapper strikes: `struck` fires and, if you gave it one, a
