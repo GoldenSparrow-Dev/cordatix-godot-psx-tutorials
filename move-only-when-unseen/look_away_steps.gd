@@ -1,7 +1,7 @@
 extends Node3D
 ## How to Make Something Move Only When the Player Looks Away in Godot 4
 ## Cordatix Godot 4 PSX tutorials, MIT licensed: https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials
-## The devlog: https://cordatix.itch.io/silent-dread/devlog/1726836/how-to-make-something-move-only-when-the-player-looks-away-in-godot-4-silent-dread
+## Written for: https://cordatix.itch.io/haunted-psx-monsters
 ## Moves on to its next state only while nobody sees it. Put the states under it as children (Hanging, Leaning,
 ## Closer, Gone): the first one shows, and each time the player has seen it and looks away for unseen_delay seconds,
 ## the next one takes its place. Walls have collision on layer 1; the player's body and the thing's own on another.

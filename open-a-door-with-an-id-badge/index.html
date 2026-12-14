@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cordatix: How to Open a Lab Door with an ID Badge in Godot 4</title>
+<meta name="description" content="Cordatix Godot 4 PSX tutorial: A badge reader for any door: the lamp goes green and the door opens for a player who carries the badge; without it the lamp…">
+<link rel="canonical" href="https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/open-a-door-with-an-id-badge/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cordatix">
+<meta property="og:title" content="Cordatix: How to Open a Lab Door with an ID Badge in Godot 4">
+<meta property="og:description" content="Cordatix Godot 4 PSX tutorial: A badge reader for any door: the lamp goes green and the door opens for a player who carries the badge; without it the lamp…">
+<meta property="og:url" content="https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/open-a-door-with-an-id-badge/">
+<meta property="og:image" content="https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/open-a-door-with-an-id-badge/thumb.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../site.css">
+<link rel="icon" href="../favicon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "author": {"@type": "Organization", "name": "Cordatix", "sameAs": ["https://cordatix.itch.io", "https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials"], "url": "https://cordatix.itch.io"}, "description": "A badge reader for any door: the lamp goes green and the door opens for a player who carries the badge; without it the lamp blinks red and a signal says to play the buzz", "headline": "How to Open a Lab Door with an ID Badge in Godot 4", "image": "https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/open-a-door-with-an-id-badge/thumb.png", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://opensource.org/licenses/MIT", "mainEntityOfPage": "https://goldensparrow-dev.github.io/cordatix-godot-psx-tutorials/open-a-door-with-an-id-badge/", "programmingLanguage": "GDScript", "publisher": {"@type": "Organization", "name": "Cordatix", "sameAs": ["https://cordatix.itch.io", "https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials"], "url": "https://cordatix.itch.io"}}</script>
+</head>
+<body>
+<header class="top"><a class="brand" href="../">CORDATIX</a><nav><a href="../">Tutorials</a> <a href="../samplers.html">Free samplers</a> <a href="../packs.html">Packs</a> <a href="https://cordatix.itch.io">Store on itch.io</a></nav></header>
+<main>
+<p class="crumbs"><a href="../">Tutorials</a> › Open a Lab Door with an ID Badge</p>
+<h1>How to Open a Lab Door with an ID Badge in Godot 4</h1>
+<p class="lede">A badge reader for any door: the lamp goes green and the door opens for a player who carries the badge; without it the lamp blinks red and a signal says to play the buzz.</p>
+<figure><img src="badge_door.gif" width="384" height="216" alt="In a pale tiled lab, a keycard reader beside a blue steel door blinks red as you walk up and the door stays shut; you take an ID badge from a crate across the room and come back, the reader&#x27;s lamp turns green, and the door swings open onto the lab, where you walk in"></figure>
+<p>A locked door is the oldest trick in a facility, and the easiest to get wrong: a reader that opens for anyone, or for no one. One script on any door: a reader that opens it only for a player who carries the badge, its lamp green for them and blinking red for anyone else, with signals to hang a buzz and a latch click on.</p>
+<p class="muted">Script: <a href="badge_door.gd">badge_door.gd</a> (MIT) · Godot 4.3 or newer · <a href="https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials/tree/main/open-a-door-with-an-id-badge">its folder on GitHub</a></p>
+<h2>How to use it</h2>
+<ol>
+<li>Put <code>badge_door.gd</code> on an empty <code>Node3D</code> beside your door: that node is the reader. It builds a small plate and lamp of its own.</li>
+<li>Set <code>door</code> to the node that moves: a leaf whose origin is its hinge (<code>open_degrees</code> turns it about its up axis) or a sliding door (<code>open_slide</code>).</li>
+<li>Put your player in the group &quot;player&quot;. Call <code>BadgeDoor.give(player)</code> when it picks the badge up and <code>BadgeDoor.take(player)</code> when it is used up; badges are kept on the player as metadata, so nothing about your inventory is assumed. <code>badge_id</code> names the badge, for several doors.</li>
+<li>Set <code>reach</code>, <code>open_time</code> and <code>stay_open</code>; connect <code>granted</code>, <code>denied</code>, <code>opened</code> and <code>closed</code>.</li>
+</ol>
+<h2>What it needs</h2>
+<ul class="lines">
+<li>Godot 4.3 or newer (the Compatibility renderer is enough).</li>
+<li>A door of your own that moves as one node, and a player node in the group &quot;player&quot;.</li>
+</ul>
+<h2>Try it free</h2>
+<p>The code needs no file of any pack. <a href="https://cordatix.itch.io/cordatix-psx-facility-free">Cordatix PSX Facility Free Sampler</a> has the lab room from the GIF, with its door and the ID badge, to walk through; the sampler has no reader model (the reader in the GIF is the script&#x27;s own plate), and the keycard readers are in the Facility Kit.</p>
+<h2>How it was tested</h2>
+<p>In Godot 4.3 and 4.7.2, on stand-in nodes in an empty project: far away it stays shut and quiet; without the badge the lamp blinks and denied fires once; a badge for another door does not open it; with the badge granted fires, the lamp turns green and the door opens; it waits while you stand there and shuts after the delay; take the badge and it denies again.</p>
+<h2>The code</h2>
+<pre><code>class_name BadgeDoor
+extends Node3D
+## How to Open a Lab Door with an ID Badge in Godot 4
+## Cordatix Godot 4 PSX tutorials, MIT licensed: https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials
+## Written for: https://cordatix.itch.io/cordatix-psx-facility-kit
+## A badge reader for any door, in Godot 4.3+. Put this script on an empty Node3D beside your door (the reader),
+## point `door` at the node that moves (a leaf whose origin is its hinge, or a sliding door), and put your player in
+## the group &quot;player&quot;. It builds its own reader: a plate with a lamp that is red until it lets you in.
+## A player that carries the badge walks up: the lamp goes green and the door opens; it shuts again `stay_open`
+## seconds after you leave. Without the badge the lamp blinks red and `denied` fires (hang a buzz on it).
+## Give the badge with BadgeDoor.give(player) when the player picks it up; take it with BadgeDoor.take(player).
+
+signal granted
+signal denied
+signal opened
+signal closed
+
+@export var door: Node3D
+@export var badge_id := &quot;lab&quot;
+@export var open_degrees := -95.0          ## a swinging door turns this far about its own origin (its hinge)
+@export var open_slide := Vector3.ZERO     ## a sliding door moves this far (its own units); use either or both
+@export var reach := 1.6                   ## metres from the reader, along the floor
+@export var open_time := 0.6
+@export var stay_open := 3.0
+@export var blink_time := 0.8
+
+var is_open := false
+var lamp_material := StandardMaterial3D.new()
+var player: Node3D
+var _t := 0.0          # how open the door is, 0 shut to 1 open
+var _hold := 0.0
+var _cool := 0.0
+var _blink := 0.0
+var _rest := Transform3D.IDENTITY
+
+
+static func give(who: Node, id := &quot;lab&quot;) -&gt; void:
+	var held: Array = who.get_meta(&quot;badges&quot;, [])
+	if not held.has(id):
+		held.append(id)
+	who.set_meta(&quot;badges&quot;, held)
+
+
+static func take(who: Node, id := &quot;lab&quot;) -&gt; void:
+	var held: Array = who.get_meta(&quot;badges&quot;, [])
+	held.erase(id)
+	who.set_meta(&quot;badges&quot;, held)
+
+
+func _ready() -&gt; void:
+	if door:
+		_rest = door.transform
+	var plate := MeshInstance3D.new()
+	plate.mesh = BoxMesh.new()
+	(plate.mesh as BoxMesh).size = Vector3(0.16, 0.24, 0.04)
+	var dark := StandardMaterial3D.new()
+	dark.albedo_color = Color(0.12, 0.13, 0.14)
+	plate.material_override = dark
+	add_child(plate)
+	var lamp := MeshInstance3D.new()
+	lamp.mesh = BoxMesh.new()
+	(lamp.mesh as BoxMesh).size = Vector3(0.09, 0.06, 0.01)
+	lamp.position = Vector3(0, 0.06, 0.022)
+	lamp_material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	lamp.material_override = lamp_material
+	add_child(lamp)
+
+
+func _physics_process(delta: float) -&gt; void:
+	if door == null:
+		return
+	if player == null:
+		player = get_tree().get_first_node_in_group(&quot;player&quot;) as Node3D
+	var a := global_position
+	var near := false
+	if player:
+		var b := player.global_position
+		near = Vector2(a.x - b.x, a.z - b.z).length() &lt; reach
+	_cool -= delta
+	if near and not is_open and _cool &lt;= 0.0:
+		if (player.get_meta(&quot;badges&quot;, []) as Array).has(badge_id):
+			is_open = true
+			granted.emit()
+		else:
+			_cool = blink_time + 0.4        # no badge: blink, buzz, and wait a moment before the next try
+			_blink = blink_time
+			denied.emit()
+	if is_open:
+		_hold = stay_open if near else _hold - delta     # it waits while you stand in reach
+		if _hold &lt;= 0.0:
+			is_open = false
+	var before := _t
+	_t = move_toward(_t, 1.0 if is_open else 0.0, delta / open_time)
+	if before &lt; 1.0 and _t &gt;= 1.0:
+		opened.emit()
+	if before &gt; 0.0 and _t &lt;= 0.0:
+		closed.emit()
+	door.transform = _rest * Transform3D(Basis(Vector3.UP, deg_to_rad(open_degrees * _t)), open_slide * _t)
+	_blink = maxf(_blink - delta, 0.0)
+	var dark := _blink &gt; 0.0 and int(_blink / 0.2) % 2 == 1      # blinks at 2.5 a second, never more
+	lamp_material.albedo_color = Color(0.2, 1.0, 0.3) if is_open else (Color(0.2, 0.0, 0.0) if dark else Color(1.0, 0.1, 0.1))
+</code></pre>
+<h2>The devlog and the pack</h2>
+<p>The step-by-step walkthrough comes as a devlog on itch.io on 14 December 2026; this page is the tutorial until then. It is written for <a href="https://cordatix.itch.io/cordatix-psx-facility-kit">Cordatix PSX Facility Kit</a>, a PS1-style asset pack by <a href="https://cordatix.itch.io">Cordatix</a> for Godot 4, Unity, Unreal and Blender.</p>
+</main>
+<footer><p>Cordatix: PS1-style asset packs for Godot 4, Unity, Unreal and Blender, on <a href="https://cordatix.itch.io">itch.io</a>. The tutorials' code on <a href="https://github.com/GoldenSparrow-Dev/cordatix-godot-psx-tutorials">GitHub</a>, MIT licensed; the pictures show Cordatix asset packs and are not covered by the MIT license.</p></footer>
+</body>
+</html>

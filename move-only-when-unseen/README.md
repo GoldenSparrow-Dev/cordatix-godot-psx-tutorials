@@ -18,7 +18,7 @@ A thing that moves only while nobody looks at it: the player turns round, turns 
 
 ## Try it free
 
-The [Silent Dread Free Sampler](https://cordatix.itch.io/silent-dread-free) has Hanging Coat Illusion: its OBJ folder has the four poses (hanging, leaning, closer, gone) to put under the node.
+The Cordatix PSX Horror Free Sampler has Hanging Coat Illusion: its Models zip's OBJ folder has the four poses (hanging, leaning, closer, gone) to put under the node.
 
 ## Tested
 
@@ -26,6 +26,6 @@ In Godot 4.3 and 4.7.2: it never changes while the camera sees it (in view, half
 
 ## The devlog and the pack
 
-The step-by-step walkthrough is the devlog [How to Make Something Move Only When the Player Looks Away in Godot 4 (Silent Dread)](https://cordatix.itch.io/silent-dread/devlog/1726836/how-to-make-something-move-only-when-the-player-looks-away-in-godot-4-silent-dread) on itch.io, written for [Silent Dread](https://cordatix.itch.io/silent-dread), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
+This tutorial was first a devlog of Silent Dread, whose set pieces are now the Silent Dread bonus of Cordatix PSX Horror Monsters; that page is closed, so the script and this README are the whole tutorial. It is written for [Cordatix PSX Horror Monsters](https://cordatix.itch.io/haunted-psx-monsters), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
 
 The code is MIT licensed ([LICENSE](../LICENSE)). The pictures show Cordatix asset packs and are not covered by the MIT license.

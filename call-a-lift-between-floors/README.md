@@ -27,6 +27,6 @@ In Godot 4.3 and 4.7.2, on its lift of boxes: the ground doors open at the start
 
 ## The devlog and the pack
 
-The step-by-step walkthrough comes as a devlog on itch.io on 10 December 2026; this README is the tutorial until then. It is written for [PSX Horror Spaces](https://cordatix.itch.io/haunted-psx-spaces), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
+The step-by-step walkthrough comes as a devlog on itch.io on 23 December 2026; this README is the tutorial until then. It is written for [PSX Horror Spaces](https://cordatix.itch.io/haunted-psx-spaces), a PS1-style asset pack by [Cordatix](https://cordatix.itch.io) for Godot 4, Unity, Unreal and Blender.
 
 The code is MIT licensed ([LICENSE](../LICENSE)). The pictures show Cordatix asset packs and are not covered by the MIT license.
